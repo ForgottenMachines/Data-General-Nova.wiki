@@ -29,3 +29,29 @@ Overview of some of the more prominent computer models developed by Data General
 
 ## Resources 
 * https://www.commodorez.com/novarsc.html - Commodore Z's Links
+
+
+# History
+
+Data General was founded in 1968 by Edson de Castro, Henry Burkhardt III, and Richard Sogge, three engineers who had previously worked at Digital Equipment Corporation (DEC). The foundation of Data General can be seen as a direct result of de Castro's vision for a new kind of minicomputer and his disagreement with the direction DEC was taking at the time. Here's a detailed look into the how and why behind the inception of Data General:
+
+### The Genesis of Data General:
+Edson de Castro's Vision: De Castro was instrumental in the development of the PDP-8 at DEC, one of the first successful minicomputers. However, he had ideas for a new machine that would be even simpler and less expensive than the PDP-8. His vision was to create a 16-bit minicomputer that would be more powerful and versatile than the 12-bit PDP-8.
+
+Disagreement at DEC: De Castro proposed his idea for the new minicomputer at DEC, but the company was not interested in pursuing it. DEC was more focused on their 12-bit line and didn't see the immediate need to shift to a 16-bit architecture. This disagreement led de Castro to contemplate starting his own company.
+
+Formation of Data General: In 1968, de Castro, along with Burkhardt and Sogge, left DEC to establish their own company, originally named Data General Corporation. The name reflected their focus on general-purpose data processing equipment.
+
+First Product - NOVA: The company's first product, the NOVA, was exactly what de Castro had envisioned - a 16-bit minicomputer that was simple, small, inexpensive, and powerful. Introduced in 1969, the NOVA was a significant success and helped establish Data General as a key player in the computer industry.
+
+### Reasons for Success:
+1. Filling a Market Gap: Data General's products filled a gap in the market for small, affordable, yet powerful minicomputers. This appealed to a wide range of customers who needed computing power but couldn't afford the large mainframe computers.
+
+1. Innovation and Simplicity: The design of the NOVA was innovative, focusing on simplicity and ease of use. This made it attractive to businesses and educational institutions.
+
+1. Competitive Pricing: Data General's pricing strategy made their computers accessible to a broader market, challenging the dominance of larger and more established companies.
+
+1. Versatility of Products: The NOVA, and subsequent products from Data General, were versatile and found applications in various fields, from education and business to scientific research.
+
+### Legacy:
+Data General's emergence and success in the minicomputer market were part of a broader shift in the computing industry from large, expensive mainframe computers to smaller, more affordable minicomputers. This shift opened up computing to a much wider range of users and applications, paving the way for the personal computer revolution. The company's story, particularly the development of their flagship NOVA computer, is a classic example of innovation driven by entrepreneurial spirit in the face of industry conservatism.
