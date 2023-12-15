@@ -19,6 +19,7 @@ Overview of some of the more prominent computer models developed by Data General
 
 ## Hardware
 * [[Nova 1]]
+* [[NOVA 1200]]
 * [[Nova 2]]
 * [[Nova 3]]
 * [[Nova 4]]
