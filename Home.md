@@ -5,11 +5,11 @@ Overview of some of the more prominent computer models developed by Data General
 
 1. **Data General NOVA** (1969): The original 16-bit minicomputer that started the NOVA series. It was one of the first minicomputers to use integrated circuits.
 
-1. **Data General NOVA 2** (early 1970s): An updated version with additional features and capabilities.
+1. **Data General NOVA 2** (early 1970s): additional features and capabilities.
 
-1. **Data General NOVA 3** (mid-1970s): Further enhancements were made in this model, including improved processing capabilities.
+1. **Data General NOVA 3** (mid-1970s): improved processing capabilities.
 
-1. **Data General NOVA 4** (late 1970s): One of the later models in the NOVA line, featuring advanced processing speeds and expanded memory options.
+1. **Data General NOVA 4** (late 1970s): featuring advanced processing speeds and expanded memory options.
 
 1. **Data General Eclipse** (1974): A more powerful line that succeeded the NOVA, aimed at the business market.
 
@@ -18,11 +18,13 @@ Overview of some of the more prominent computer models developed by Data General
 1. **Data General Aviion** (1990s): A line of Unix-based servers that marked Data General's entry into the Unix market and later, the Windows NT market.
 
 ## Hardware
-* [[Nova 1]]
-* [[NOVA 1200]]
-* [[Nova 2]]
-* [[Nova 3]]
-* [[Nova 4]]
+* [[NOVA 1]] - original NOVA
+* [[SuperNOVA]] - core to IC RAM evolution
+* [[NOVA 1200]] - the cost reduced NOVA 1, 1200ns memory, Fairchild 4-bit ALU 74181 based
+* [[NOVA 840]] - 17bit NOVA
+* [[Nova 2]] - simpler, smaller NOVA
+* [[Nova 3]] - faster, TTL cpu
+* [[Nova 4]] - the suprise NOVA, same as the Eclipse S/140, four AMD Am2901 bit-slice ALUs
 
 
 ## Software
